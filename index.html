@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home Page</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <nav >
+      <a href="index.html" class="logo">EventHub</a>
+      <ul class="nav-links">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="registrations.html#register-section">Register</a></li>
+        <li><a href="#contact-footer">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="events">
+      <img src="images\home-1.jpg" alt="Students collaborating at an EventHub session" class="events-image" />
+      <div class="event-content">
+        <h1>Welcome to EventHub</h1>
+        <p>Discover workshops, coding competitions, seminars, cultural programmes, and career sessions across our campus.</p>
+        <a href="events.html" class="btn btn-primary">Explore Events</a>
+      </div>
+    </section>
+
+    <section class="about">
+      <h2>About Campus Events</h2>
+      <p>
+        EventHub brings together students and faculty to learn new skills, compete in technical challenges,
+        celebrate campus culture, and prepare for future careers in one central portal.
+      </p>
+    </section>
+
+    <section class="upcoming-events">
+      <h2>Upcoming Events</h2>
+      <div id="home-events-container" class="events-grid">
+        <article class="event-card">
+          <img src="images\home-2.jpg" alt="Web Development Workshop" />
+          <span class="event-category">Technical Workshop</span>
+          <h3>Frontend Essentials Workshop</h3>
+          <p class="event-date"><strong>Date:</strong> 12 Dec 2026 | <strong>Venue:</strong> Seminar Hall A</p>
+          <p class="event-desc">Hands-on session covering responsive layouts and interactive web pages.</p>
+          <p class="event-fee"><strong>Fee:</strong> ₹150</p>
+          <div class="card-actions">
+            <a href="events.html?event=Frontend%20Essentials%20Workshop" class="btn">View Details</a>
+            <a href="registrations.html?event=Frontend%20Essentials%20Workshop#register-section" class="btn btn-primary">Register Now</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact-footer">
+    <h2>Contact Us</h2>
+    <p>Email: events@eventhub.edu.in | Phone: +91 98765 43210 | Campus Block B, Room 102</p>
+    <ul class="links">
+      <li><a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+      <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+      <li><a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+    </ul>
+    <p>&copy; 2026 EventHub. All rights reserved.</p>
+  </footer>
+
+  <script src="js/events.js"></script>
+</body>
+</html>

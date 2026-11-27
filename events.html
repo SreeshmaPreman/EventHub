@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EventHub — Explore Events</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <nav >
+      <a href="index.html" class="logo">EventHub</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="events.html" aria-current="page">Events</a></li>
+        <li><a href="registrations.html#register-section">Register</a></li>
+        <li><a href="index.html#contact-footer">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="events-header">
+      <h1>Explore Events</h1>
+      <p>Search by event name or filter by category to find sessions that match your interests.</p>
+
+      <div class="search-box">
+        <label for="search-input">Search by Event Name</label>
+        <input type="search" id="search-input" placeholder="Type an event name..." />
+
+        <div class="category-suggestion" role="group" aria-label="Filter by Category">
+          <button type="button" class="filter-btn active" data-category="All">All</button>
+          <button type="button" class="filter-btn" data-category="Technical Workshop">Technical Workshop</button>
+          <button type="button" class="filter-btn" data-category="Seminar">Seminar</button>
+          <button type="button" class="filter-btn" data-category="Coding Competition">Coding Competition</button>
+          <button type="button" class="filter-btn" data-category="Cultural Event">Cultural Event</button>
+          <button type="button" class="filter-btn" data-category="Career Development">Career Development</button>
+        </div>
+      </div>
+    </section>
+
+    <section >
+      <p id="no-events-message" class="empty-message" hidden>No matching events found. Try another keyword or category.</p>
+      <div id="events-list" class="events-grid"></div>
+    </section>
+
+    <section id="event-details-panel" class="event-details" hidden>
+      <h2>Event Details</h2>
+      <div id="event-details-content"></div>
+      <button type="button" id="close-details-btn" class="btn">Close Details</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>Email: events@eventhub.edu.in | Phone: +91 98765 43210</p>
+    <p>&copy; 2026 EventHub. All rights reserved.</p>
+  </footer>
+
+  <script src="js/events.js"></script>
+</body>
+</html>
